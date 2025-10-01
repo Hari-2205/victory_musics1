@@ -1,0 +1,145 @@
+/* Footer container styles */
+.footer-container {
+    background: linear-gradient(to right, #1a1a2e, #282a36); /* Gradient dark background for a modern look */
+    color: #fff; /* White text for contrast */
+    padding: 40px 20px;
+    font-family: 'Poppins', sans-serif; /* Professional font */
+  }
+  
+  /* Footer content layout */
+  .footer-content {
+    display: flex;
+    justify-content: space-between; /* Align content horizontally */
+    flex-wrap: wrap; /* Ensure responsiveness */
+    gap: 20px; /* Space between items */
+    max-width: 1200px; /* Center the footer content */
+    margin: 0 auto;
+  }
+  
+  /* Footer logo section */
+  .footer-logo {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+  }
+  
+  .footer-logo h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #ffcc00; /* Gold color for the title */
+  }
+  
+  .footer-logo p {
+    
+    font-size: 1.1em;
+    color: #ffffff
+  }
+  
+  /* Footer links section */
+  .footer-links {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+  }
+  
+  .footer-links h4 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #ffcc00; /* Gold color for subheadings */
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links ul li {
+    margin: 8px 0;
+  }
+  
+  .footer-links ul li a {
+    color: #fff; /* White for links */
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-links ul li a:hover {
+    color: #ffcc00; /* Gold color on hover */
+  }
+  
+  /* Footer social section */
+  .footer-social {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+  }
+  
+  .footer-social h4 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #ffcc00;
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 50%; /* Circular icons */
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.2); /* Slight zoom effect */
+    filter: brightness(1.2); /* Brightness effect */
+  }
+  
+  /* Footer contact section */
+  .footer-contact {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+  }
+  
+  .footer-contact h4 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #ffcc00;
+  }
+  
+  .footer-contact p {
+    margin: 5px 0;
+    font-size: 1.1em;
+    color: #ffffff;
+  }
+  
+  /* Footer bottom section */
+  .footer-bottom {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #fffefe; /* Light gray for subtle effect */
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .footer-content {
+      flex-direction: column; /* Stack content vertically */
+      text-align: center;
+      color: #fff;
+    }
+  
+    .footer-logo h3,
+    .footer-links h4,
+    .footer-social h4,
+    .footer-contact h4 {
+      font-size: 1.2em;
+      color: #ffffff; /* Adjust heading size for smaller screens */
+    }
+  }
+  

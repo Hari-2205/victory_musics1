@@ -1,0 +1,59 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #1a1a1a;
+  color: white;
+  position: sticky; /* Keeps the navbar at the top */
+  top: 0; /* Ensures it sticks to the top */
+  z-index: 1000; /* Places it above other elements */
+}
+
+/* Brand/logo styling */
+.navbar-brand {
+  font-size: 1.9rem;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  color: #f0b7f0;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+/* Navbar navigation items container */
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual navigation items */
+.nav-item {
+  margin: 0 15px;
+}
+
+/* Navigation links */
+.nav-link {
+  font-size: 1rem;
+  font-family: 'Georgia', serif;
+  color: #f0b7f0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for navigation links */
+.nav-link:hover {
+  color: #007bff;
+}
+
+/* Highlight for Cart link */
+.nav-item .nav-link.cart-link {
+  font-weight: bold;
+  color: #ffc107;
+}
+
+.nav-item .nav-link.cart-link:hover {
+  color: #ff9f00;
+}

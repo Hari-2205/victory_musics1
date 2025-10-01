@@ -1,0 +1,50 @@
+/* Background image styling */
+.home-background {
+  background-image: url('../Images/music1.jpg'); /* Path to your image */
+  background-size: cover; /* Ensures the image covers the entire background */
+  background-repeat: no-repeat; /* Prevent repetition */
+  background-position: center; /* Centers the image */
+  height: 100vh; /* Full viewport height */
+  position: relative; /* Positions elements relative to this container */
+}
+
+/* Home container for centering content */
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%; /* Ensures content is vertically centered */
+}
+
+/* Title box overlay styling */
+.title-box {
+  background: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+  padding: 30px;
+  border-radius: 10px; /* Rounded corners for the box */
+  text-align: center;
+  width: 80%;
+  max-width: 600px; /* Limits maximum width */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Adds depth with shadow */
+}
+/* Assuming the text box has a specific class like 'text-box' */
+/* Hover effect for the text box */
+.title-box:hover {
+  border-color: #007bff; /* Change border color on hover */
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.5); /* Add subtle glow effect */
+}
+
+
+/* Title styling */
+.home-title {
+  font-size: 3em; /* Large font size */
+  font-family: 'Georgia', serif; /* Elegant font */
+  color: #1a1a2e; /* Dark blue text */
+  margin-bottom: 10px; /* Space below the title */
+}
+
+/* Tagline styling */
+.home-tagline {
+  font-size: 1.4em; /* Slightly smaller font size */
+  font-family: 'Georgia', serif;
+  color: #580395; /* Gold color for tagline */
+}

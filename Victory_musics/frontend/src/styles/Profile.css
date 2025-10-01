@@ -1,0 +1,169 @@
+/* General container styling */
+.profile-container {
+    background: linear-gradient(to bottom, #1e1e1e, #121212); /* Sleek dark gradient background */
+    padding: 40px;
+    font-family: 'Poppins', sans-serif; /* Clean and professional font */
+    color: #ffffff; /* Bright white text for readability */
+    border-radius: 15px; /* Smooth rounded corners */
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.8); /* Adds depth */
+    max-width: 900px;
+    margin: 40px auto; /* Center container */
+  }
+  
+  /* Page heading */
+  .profile-container h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #00bfff; /* Bright blue for heading */
+    text-transform: uppercase;
+    letter-spacing: 3px; /* Elegant spacing */
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 0px 4px 10px rgba(0, 191, 255, 0.3); /* Subtle glow effect */
+  }
+  
+  /* Form styling */
+  form {
+    margin-top: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    font-size: 1.2rem;
+    color: #d3d3d3; /* Subtle gray for labels */
+    margin-bottom: 10px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #333; /* Dark border */
+    border-radius: 5px;
+    background-color: #121212; /* Dark input background */
+    color: #ffffff; /* Bright text for input */
+    transition: border 0.3s ease, background-color 0.3s ease;
+  }
+  
+  input:focus {
+    border: 2px solid #00bfff; /* Bright blue highlight on focus */
+    background-color: #1a1a1a; /* Slightly lighter background on focus */
+  }
+  
+  button {
+    background: linear-gradient(to right, #007bff, #00cfff); /* Gradient blue for buttons */
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border-radius: 50px; /* Rounded buttons */
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  button:hover {
+    transform: scale(1.1); /* Slight zoom effect on hover */
+    background: linear-gradient(to left, #007bff, #00cfff); /* Reverse gradient on hover */
+  }
+  
+  button:disabled {
+    background: #444; /* Disabled button styling */
+    color: #aaa;
+    cursor: not-allowed;
+  }
+  
+  /* Loading message */
+  .loading {
+    font-size: 1.2rem;
+    color: #00bfff; /* Bright blue for loading message */
+    text-align: center;
+  }
+  
+  /* Error message */
+  .error {
+    font-size: 1.2rem;
+    color: #ff4d4d; /* Vibrant red for error message */
+    text-align: center;
+  }
+  
+  /* Success message */
+  .success {
+    font-size: 1.2rem;
+    color: #00ff80; /* Bright green for success message */
+    text-align: center;
+  }
+  
+  /* Orders section */
+  .orders {
+    margin-top: 40px;
+  }
+  
+  .orders h3 {
+    font-size: 2rem;
+    color: #00bfff; /* Bright blue for subheading */
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .orders ul {
+    list-style: none; /* Removes default list styling */
+    padding: 0;
+  }
+  
+  .orders ul li {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: #242424; /* Dark gray background for items */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.7); /* Subtle shadow for depth */
+    color: #d3d3d3; /* Light gray text */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  .orders ul li:hover {
+    background: #00bfff; /* Bright blue background on hover */
+    color: #ffffff; /* Bright white text on hover */
+    transform: scale(1.05); /* Slight zoom effect */
+  }
+  
+  .orders ul li strong {
+    color: #ffffff; /* Bright white for important text */
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .profile-container {
+      padding: 20px;
+    }
+  
+    .profile-container h2 {
+      font-size: 2rem;
+    }
+  
+    label {
+      font-size: 1rem;
+    }
+  
+    input {
+      font-size: 0.9rem;
+    }
+  
+    button {
+      font-size: 0.9rem;
+      padding: 10px 15px;
+    }
+  
+    .orders h3 {
+      font-size: 1.8rem;
+    }
+  
+    .orders ul li {
+      font-size: 1rem;
+      padding: 10px;
+    }
+  }
+  

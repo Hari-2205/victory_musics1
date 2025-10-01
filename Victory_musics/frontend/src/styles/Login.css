@@ -1,0 +1,74 @@
+/* Scope styles specifically to the login-container */
+.login-container {
+  width: 400px;
+  margin: 50px auto; /* Center the box horizontally */
+  padding: 30px;
+  background-color: white; /* White background for the box */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  font-family: Arial, sans-serif;
+}
+
+/* Header styling */
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333; /* Dark text for the title */
+  font-size: 24px;
+}
+
+/* Form group styling for input fields */
+.login-container .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.login-container .form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.login-container .form-group input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Submit button styling */
+.login-container .btn-primary {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  color: white;
+  background-color: #007bff; /* Blue background */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container .btn-primary:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Signup and Forgot Password link styling */
+.login-container .extra-options {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.login-container .extra-options a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #007bff;
+  margin: 0 10px;
+}
+
+.login-container .extra-options a:hover {
+  text-decoration: underline;
+}

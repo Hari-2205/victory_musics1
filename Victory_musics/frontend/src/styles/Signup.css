@@ -1,0 +1,106 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Center the signup form container */
+  .signup-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 100px auto; /* Centered with top margin */
+    background-color: #ffffff; /* White background for the form */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+    display: flex;
+    flex-direction: column; /* Align elements vertically */
+    align-items: center; /* Center elements horizontally */
+  }
+  
+  /* Form heading styling */
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333; /* Dark text for better readability */
+    font-size: 24px;
+  }
+  
+  /* Styling for the input fields */
+  .input-box {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #555; /* Medium gray */
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd; /* Light gray border */
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  input:focus {
+    outline: none;
+    border-color: #007BFF; /* Blue border on focus */
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2); /* Subtle glow effect */
+  }
+  
+  /* Submit button styling */
+  .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Green background */
+    border: none;
+    color: #fff; /* White text */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+  }
+  
+  .btn:hover {
+    background-color: #218838; /* Darker green on hover */
+  }
+  
+  /* Link styling */
+  p {
+    text-align: center;
+    margin-top: 15px;
+    color: #555; /* Medium gray */
+  }
+  
+  p span {
+    color: #007BFF; /* Blue color for link */
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  /* Mobile responsiveness */
+  @media (max-width: 480px) {
+    .signup-container {
+      padding: 20px;
+      margin: 50px auto;
+    }
+  
+    h2 {
+      font-size: 20px;
+    }
+  
+    input, .btn {
+      font-size: 14px;
+    }
+  }
+  
